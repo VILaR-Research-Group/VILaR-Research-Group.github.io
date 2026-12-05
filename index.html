@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VILaR Research Group · Vision-Language and Representation Research</title>
+  <meta name="description" content="VILaR is a student-led research group studying how models represent, connect, and trust information across language and vision.">
+  <meta property="og:title" content="VILaR Research Group">
+  <meta property="og:description" content="Vision-Language and Representation Research. How do models connect what they see with what they say, and how confident should they be?">
+  <meta property="og:image" content="https://vilar-research-group.github.io/assets/vilar-logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/favicon.png" alt="" width="28" height="28">
+        <span>VILaR</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#people">People</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <img class="hero-logo" src="assets/vilar-logo.png" alt="VILaR logo" width="300" height="300">
+        <div class="hero-text">
+          <p class="eyebrow">Vision-Language and Representation Research</p>
+          <h1>VILaR Research Group</h1>
+          <p class="lede">How do models connect what they see with what they say, and how confident should they be?</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#research">Our research</a>
+            <a class="btn btn-ghost" href="https://github.com/VILaR-Research-Group">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p class="body-lg">
+          <strong>VILaR</strong> is a student-led research group studying how machine learning models
+          <em>represent</em>, <em>connect</em>, and <em>trust</em> information across language and vision.
+          We aim to publish at leading venues in natural language processing, machine learning, and computer vision.
+        </p>
+      </div>
+    </section>
+
+    <section id="research" class="section alt">
+      <div class="container">
+        <h2>Guiding Questions</h2>
+        <p class="section-sub">Our research is organized around three central questions.</p>
+        <div class="grid three">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Representations</h3>
+            <p>What do foundation models actually encode, and how is that knowledge structured?</p>
+          </article>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Vision &harr; Language</h3>
+            <p>How should two modalities be aligned so that meaning is preserved across them?</p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Reliability</h3>
+            <p>When should we trust a model's prediction, and how can we tell when it is wrong?</p>
+          </article>
+        </div>
+
+        <h2 class="mt">Research Directions</h2>
+        <div class="directions">
+          <div class="direction">
+            <h4>Multimodal Learning</h4>
+            <p>Vision-language models; image&ndash;text alignment</p>
+          </div>
+          <div class="direction">
+            <h4>Representation Learning</h4>
+            <p>Foundation encoders (BERT, CLIP); JEPA-style objectives</p>
+          </div>
+          <div class="direction">
+            <h4>Uncertainty Estimation</h4>
+            <p>Hallucination detection; error attribution in VLMs</p>
+          </div>
+          <div class="direction">
+            <h4>Optimal Transport</h4>
+            <p>Structured matching; soft alignment between modalities</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="people" class="section">
+      <div class="container">
+        <h2>Group Leads</h2>
+        <div class="grid two people">
+          <article class="person">
+            <a href="https://nhatkhangcs.github.io"><img src="assets/khang.jpg" alt="Vo Hoang Nhat Khang" width="160" height="160"></a>
+            <div>
+              <h3><a href="https://nhatkhangcs.github.io">Vo Hoang Nhat Khang</a></h3>
+              <p class="role">Ph.D. Student in Natural Language Processing</p>
+              <p class="affil">Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</p>
+              <ul class="tags">
+                <li>Vision-language models</li>
+                <li>Uncertainty quantification</li>
+                <li>Hallucination detection</li>
+                <li>Multimodal learning</li>
+              </ul>
+            </div>
+          </article>
+          <article class="person">
+            <a href="https://tracducanh.github.io"><img src="assets/ducanh.jpg" alt="Dinh Trac Duc Anh" width="160" height="160"></a>
+            <div>
+              <h3><a href="https://tracducanh.github.io">Dinh Trac Duc Anh</a></h3>
+              <p class="role">Research Assistant</p>
+              <p class="affil">CAIR, VinUniversity</p>
+              <ul class="tags">
+                <li>Optimal transport</li>
+                <li>Representation learning</li>
+                <li>NLP</li>
+                <li>Linguistics</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container narrow center">
+        <h2>Get in Touch</h2>
+        <p class="body-lg">
+          We welcome discussion and collaboration with researchers and students who share our interests.
+          Reach out through the group leads' personal pages, or open an issue or discussion in any of our repositories.
+        </p>
+        <div class="hero-actions center">
+          <a class="btn btn-primary" href="https://github.com/VILaR-Research-Group">VILaR on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="motto">See &middot; Understand &middot; Represent &middot; Innovate</p>
+      <p>&copy; <span id="year">2026</span> VILaR Research Group</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
