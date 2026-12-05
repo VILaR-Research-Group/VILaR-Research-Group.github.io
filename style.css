@@ -145,6 +145,7 @@ h2.mt { margin-top: 72px; margin-bottom: 28px; }
 .paper h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.15rem; line-height: 1.4; }
 .paper h3 a { color: var(--ink); }
 .paper-authors { margin: 6px 0 0; color: var(--ink-soft); font-size: 0.95rem; }
+.paper-authors strong { color: var(--ink); font-weight: 600; }
 .paper-links { margin: 6px 0 0; font-size: 0.9rem; }
 .paper-featured {
   border: 1px solid transparent;
@@ -161,3 +162,6 @@ h2.mt { margin-top: 72px; margin-bottom: 28px; }
 .paper-highlight:hover { text-decoration: none; transform: translateY(-1px); box-shadow: 0 6px 18px rgba(245, 158, 11, 0.3); }
 .paper-highlight span[aria-hidden] { color: #d97706; font-size: 1rem; }
 .paper-highlight .ph-ref { color: #92400e; opacity: 0.75; font-size: 0.8rem; }
+.paper-authors sup.eq { color: var(--violet); font-weight: 700; margin-left: 1px; cursor: help; }
+.papers-note { margin: 16px 0 0; font-size: 0.85rem; color: var(--ink-soft); }
+.papers-note sup { color: var(--violet); font-weight: 700; }
